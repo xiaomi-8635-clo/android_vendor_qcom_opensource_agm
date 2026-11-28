@@ -1,3 +1,4 @@
+ifneq ($(TARGET_PROVIDES_LIBAGM),true)
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 
@@ -221,3 +222,4 @@ LOCAL_SHARED_LIBRARIES += \
     libagmmixer
 
 include $(BUILD_EXECUTABLE)
+endif
